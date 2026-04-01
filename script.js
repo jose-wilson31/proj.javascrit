@@ -4,8 +4,8 @@ const currencySelect = document.querySelector(".currency-select");
 function convertValues() {
 
     const inputCurrencyValue = document.querySelector(".input-currency").value;
-    const currencyValueToConvert = document.querySelector(".carrency-value-to-convert");
-    const currencyValueConverted = document.querySelector(".carrency-value");
+    const currencyValueToConvert = document.querySelector(".currency-value-to-convert");
+    const currencyValueConverted = document.querySelector(".currency-value");
 
     const dolartoday = 5.20;
     const eurotoday = 6.20;

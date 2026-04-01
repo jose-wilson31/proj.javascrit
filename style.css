@@ -113,14 +113,14 @@ button:active {
     margin-top: 8px;
 }
 
-.carrency {
+.currency {
     font-weight: 14px;
     font-size: 18px;
     text-align: center;
     color: #777777;
 }
 
-.carrency-value, .carrency-value-to-convert {
+.currency-value, .currency-value-to-convert {
     font-weight: 700;
     font-size: 20px;
     text-align: center;
